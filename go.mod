@@ -1,8 +1,8 @@
 module github.com/guessi/docker-parallel-pull
 
-go 1.27.0
+go 1.27
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 require (
 	github.com/docker/docker v28.5.2+incompatible
